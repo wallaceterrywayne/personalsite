@@ -1,11 +1,13 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - CNAME
 
 website:
   title: "Terry Wayne Wallace"
-  description: "Math learning support and AI-assisted tools for health science education"
-  site-url: "https://yourname.com"
+  description: "Academic coaching, math learning support and AI-assisted tools for health science education"
+  site-url: "https://terrywaynewallace.com"
   navbar:
     left:
       - href: index.qmd
@@ -18,7 +20,7 @@ website:
         text: About
     right:
       - icon: envelope
-        href: "mailto:you@yourname.com"
+        href: "mailto:wallaceterrywayne@gmail.com"
       - icon: rss
         href: blog/index.xml
   page-footer:
