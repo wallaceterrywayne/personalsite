@@ -3,7 +3,7 @@ title: "Getting Started with Anki"
 description: "Making the most out of the best flashcard system out there"
 date: 2026-12-03
 categories: [Health Science, Education, Anki]
-image: ../files/A-flowchart.png
+# image: ../files/A-flowchart.png
 # bibliography: references.bib
 # csl: apa-6th-edition.csl
 draft: false
