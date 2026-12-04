@@ -11,6 +11,7 @@
   {
     "listing": "/blog/index.html",
     "items": [
+      "/blog/posts/2026-12-anki-guide/index.html",
       "/blog/posts/2026-11-ai-implementation-rules/index.html",
       "/blog/posts/2026-11-ai-instructor-framework/index.html",
       "/blog/posts/2026-11-welcome/index.html"
