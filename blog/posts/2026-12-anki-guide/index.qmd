@@ -1,0 +1,154 @@
+---
+title: "Getting Started with Anki"
+description: "Making the most out of the best flashcard system out there"
+date: 2026-12-01
+categories: [Health Science, Education, Anki]
+image: ../files/A-flowchart.png
+# bibliography: references.bib
+# csl: apa-6th-edition.csl
+draft: false
+resources:
+  - files/*
+---
+
+## What is Anki?
+
+Anki is a computer flashcard program with an integrated rating and scheduling system. You do your flashcards, and then after each one, you rate it based on the difficulty you had recalling the back side of the flashcard. You can select from 
+
+* Again: missed the card,
+* Hard: recalled with difficulty,
+* Good: recalled adequately,
+* Easy: recalled immediately.
+
+The rating you give the card is then used to schedule when each card should appear again. For the first time seeing a card, Again means you'll see it again in a few minutes, Hard means you'll see it again tomorrow, Good means you'll see it again in a couple of days, and Easy means that it might be a week or so until it appears again. As you repeat the deck over time, these lengths of time will increase (with the exception of Again), so that a consistently Easy-ranked card might not appear again for months. This is the power of Anki: the scheduling algorithm naturally has you focus on time and effort on the material you're struggling more on, and material you're comfortable with only shows up once in a while as a check-in. 
+
+## Why is Anki?
+
+Anki is an extremely powerful active recall and spaced-repetition tool, and both of these things have been showing to be highly effective in increasing recall and long-term retention of a wide variety of material. While Anki was originally designed for language learning, it's been applied to a wide variety of fields. In particular, it sees wide usage in the health sciences. It's ubiquitous in medical schools, and specific decks such as the AnKing deck have been developed to aid medical students in board prep. AnKing in particular is an entire collaborative organization built around the continuous evaluation and updating of a deck containing the tens of thousands of facts that are required of students preparing for board exams in medical school. The same sort of unified system doesn't exist for other health science programs, but Anki is still widely used and recommended for those students. 
+
+While Anki isn't appropriate for all learning required by a health science program, it's nearly indispensible for keeping up with the volume of memorized facts required by medicine, pharmacy, and other professional health science programs. The Ankihub website does have a thorough guide to the program [here](https://docs.ankiweb.net/manual/getting-started), it can be overwhelming to students trying to get to grips with using the app, as well as being geared to a more general audience than just health-science students. This article will try to provide a more-targetted approach specifically for students in pharmacy, nursing, medicine, and other similar programs. 
+
+## What makes for good flashcards?
+
+Before going into what settings make Anki most effective for health-science students, we'll first discuss what makes for good flashcards. 
+
+### Minimum information principle
+
+In general, each flashcard should ask about the least amount of information possible to relay the relevant fact. Avoid complicated prompts and lists. If you wanted to memorize the ten enzymes of the Krebs cycle, you should not attempt to do this with a single card listing the ten enzymes. Instead, the card should be broken up into ten separate cards, each testing a single enzyme of the list. If you try to include everything in a single card, then you have ten separate facts that cannot be tested independently. Forgetting a single one is equivalent to forgetting all of them. If you have ten separate cards, however, each fact can be tested independently. Having ten cards that ask for smaller tasks also imposes a much lighter cognitive load on the student, and will lead to a much smoother process when going through their flashcard deck. Instead of having to stop and struggle to remember all ten enzymes, they can simply answer each card one at a time, quickly identifying which enzymes they don't remember. 
+
+### Cloze cards
+
+For didactic portions of health-science programs, cloze-type cards are generally recommended. Essentially, a cloze card is a fill-in-the-blank card where the front side will provide a snippet of text with the key word or words deleted, and the back side shows those key words. 
+
+::: {.cloze-card}
+The [sinoatrial node]{.c} is the primary pacemaker of the heart.
+:::
+
+Cloze cards are effective for this type of material for several different reasons. A cloze deletion puts the the answer into context, making it easier to remember the answer with that context. A basic card type
+
+::: {.basic-card}
+What is the primary pacemaker of the heart?
+
+---
+
+**sinoatrial node**
+:::
+
+instead separates the answer from its context, which weakens the association. In some contexts, this is fine or even desirable. When learning a new language, for instance, we want to learn a new vocabulary word with an open context. In classroom components of the health sciences like this post is concerned with, however, it's just slightly less targeted retrieval (but clinical portions of health science programs can be better served by these more open context cards). 
+
+Another reason why we prefer cloze cards over other card types has to do with self-rating habits. A cloze card will have a clearly defined answer, and there's no real question if a card was missed or not. A basic card, such as one reading "sinoatrial node" could have many different associations beyond being the primary pacemaker of the heart, and it might be less clear if a student has answered the card correctly or not. 
+
+Cloze cards are written using double brackets and cloze numbers. 
+
+```markdown
+The {{c1::sinoartial node}} is the primary pacemaker of the heart.
+```
+
+This snippet will produce the example cloze card shown above, with the text in the {{c1:: }} brackets deleted from the front of the card and shown on the back. If multiple, separate pieces of text must be deleted in a single card, this can be done by repeating the brackets. 
+
+```markdown
+The normal resting heart rate for an adult is {{c1::60}}–{{c1::100}} bpm.
+```
+::: {.cloze-card}
+The normal resting heart rate for an adult is [60]{.c}–[100]{.c} bpm.
+:::
+
+Repeating the c1 in both cloze deletions makes the card show two separate blanks. You can use c2 and other numbers to create cloze siblings. These are separate cards with separate cloze deletions that are produced by the same card template. If you create a card as follows, it will produce two separate cards, one with c1 deleted and one with c2 deleted.
+
+```markdown
+The {{c1:sinoartial node}} is the primary pacemaker, firing at {{c2::60-100::rate}} bpm.
+```
+::: {.cloze-card}
+The [sinoartial node]{.c} is the primary pacemaker, firing at 60–100 bpm.
+:::
+
+::: {.cloze-card}
+The sinoartial node is the primary pacemaker, firing at [60–100]{.c hint="rate"} bpm.
+:::
+
+In the second card, the "rate" hint is produced by the "::rate" snippet in the c2 brackets.
+
+### Image-occlusion cards
+
+An image occlusion card operates almost identically to a cloze style card, except that the student will be given an image with some feature or label covered, and the student will have to answer with the covered component. These cards are effective for the same reasons as cloze cards, and also also natively supported by Anki using the image occlusion card type. A student can upload the diagram and manually draw the mask to cover the relevant items, making it relatively quick and simple to incorporate these cards into a deck as well. 
+
+::: {.io-card}
+:::: {.io-stage}
+![](files/_cardiac-image-small.jpg){fig-alt="Diagram of the cardiac conduction system"}
+
+[]{.mask .target style="left:9%; top:20.7%; width:15%; height:5%;"}
+::::
+:::
+
+Note that for both cloze cards and image occlusion cards, we still strive to satisfy the minimum information principle, testing only a single fact with a single card.
+
+## How to use Anki effectively
+
+### Rating habits
+
+Getting the most out of Anki starts with using Anki the way it was designed. There are two primary mistakes that students might make as they use Anki. The biggest issue is poor rating habits. You're given a choice of four possible ratings for any given card you review, Again, Hard, Good, Easy. Of these four, 90% of your ratings should either be Again or Good. Hard and Easy should only be used for cards that were either recalled with great difficulty or recalled very easily. If you're ever unsure, default to Good, and don't try to schedule the card yourself by selecting Hard, Good, or Easy based on the estimated scheduling time shown on the button.
+
+Again is the option you use when you fail to remember a card. Failing to remember cards is fine and accepted, but you have mark it appropriately. If you didn't remember a card, or remembered a card so slowly that it wouldn't be acceptable in testing conditions, rate it as Again. Hard is only used for cards that you remembered successfully, but only after great difficulty. You should rarely select hard, and never select Hard for cards you failed to remember. 
+
+Selecting inappropriate ratings can wreck all sorts of havoc with the scheduler and lead you to failing to retain the information successfully. 
+
+### Tagging habits
+
+The other main habit students sometimes run into trouble with is creating too many decks. You shouldn't create new decks for each course or topic. You don't even need to create separate decks for medical school information, learning a new language, and phone numbers you need to memorize. The Anki scheduler will work just fine with different types of information sorted into a single deck. If you split information up into separate decks, you can run the risk of information being forgotten as you neglect one deck or another. 
+
+Instead, the appropriate method of organizing your cards is through tags. You can tag each card with its general topic (medicine, Spanish, personal, etc.), organ system, course name/number, or whatever other label you feel is appropriate. You can then suspend cards based on their tags while still having the scheduling algorithm tracking them for when you want to activate them again or filter out personal or irrelevant cards if you wanted to share your medical school cards with a friend. 
+
+## Anki settings
+
+Anki comes with a number of settings, some of which are very important for optimizing your Anki usage. These settings can be found under the deck options. 
+
+### FSRS
+
+The most important setting you can and should change is turning on FSRS. FSRS refers to Free Spaced Reptition Scheduler, which is an updated and more advanced scheduling algorithm. The default algorithm that Anki uses is SM-2, which was designed by Piotr Wozniak for his SuperMemo software suite in 1987. It's not a poor scheduling algorithm, but learning science has progressed in the last 40 years, and better options exist. The better option that is packaged with Anki is the FSRS-6 algorithm. 
+
+When you turn on the FSRS option, Anki will show you a menu with a number of buttons, text fields, and switches. The only setting you have to worry about is "Desired Retention", which is the percentage of cards you should be expected to remember from any given review session. 100% retention is not desirable, and would require an unreasonable number of daily reviews. Instead, 80-90% retention strikes a much better balance between retention and your life, so pick a number in that range.
+
+If you'd like to see some simulations, you can hit the FSRS Simulator button to open up a simulator in Anki that will show you what your daily review habits might look like under different desired retention rates. 
+
+Once you've selected your desired retention and have a few hundred card reviews completed, click Optimize to have Anki use your review history to determine the best FSRS parameters. You should not change the parameters yourself. Roughly once a month, you can re-optimize to update your parameters based on your recent history, but you otherwise don't have to touch anything in this menu.
+
+### New cards per day
+
+The new cards per day setting is the next big lever to control the overall size of your daily review. As a general rule of thumb, X new cards per day will turn into 7X to 10X total daily reviews once your deck has settled in. If you select 30 new cards per day, you can expect to settle into 200-300 reviews per day after a few weeks. What is reasonable depends on how much you enjoy Anki and how much time you can dedicate to it. Start with a relatively low number of new cards per day at first, and then increase it if you need or want more volume. 
+
+### Max cards per day
+
+Set the maximum number of cards per day high. You never want to actually hit this number. A low max here won't make fewer cards due; it will just hide the growing backlog from you. 
+
+### New Cards and Lapses
+
+These settings involve how new cards get treated by the scheduling algorithm. As you review a new card, it will progress through learning steps until it's considered "graduated". A card in its learning steps is shown again based on fixed intervals, and not the scheduling algorithm. 
+
+If you miss a card and rate it as Again, the card becomes a relearning card, and repeats the learning steps until it can graduate again.
+
+In general, you don't need to worry about these settings. Ensure that learning and relearning steps are set to 10-15 minutes, and set Leech action to Tag Only. Leeches are cards you miss consistently. This often implies a problem with how the card itself is designed. By tagging them, you can go through and fix those cards. Suspending those cards runs the risk of losing the fact that they're supposed to test. 
+
+
+
+
+

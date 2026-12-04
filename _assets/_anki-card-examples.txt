@@ -1,0 +1,15 @@
+::: {.cloze-card}
+The [SA node]{.c} is the primary pacemaker, firing at [60–100]{.c hint="rate"} bpm.
+:::
+
+::: {.basic-card}
+What nerve innervates the deltoid?
+
+---
+
+**Axillary nerve** (C5–C6)
+:::
+
+::: {.cloze-card .flip}
+Statins inhibit [HMG-CoA reductase]{.c}.
+:::

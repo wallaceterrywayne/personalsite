@@ -35,3 +35,7 @@ format:
     css: styles.css
     toc: true
     html-math-method: katex
+    code-block-bg: "#eef1f5"
+    code-block-border-left: "#2a6fdb"
+filters:
+  - _assets/anki-cards.lua
