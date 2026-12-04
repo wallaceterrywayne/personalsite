@@ -1,7 +1,7 @@
 ---
 title: "Getting Started with Anki"
 description: "Making the most out of the best flashcard system out there"
-date: 2026-12-01
+date: 2026-12-03
 categories: [Health Science, Education, Anki]
 image: ../files/A-flowchart.png
 # bibliography: references.bib
@@ -86,7 +86,7 @@ The [sinoartial node]{.c} is the primary pacemaker, firing at 60–100 bpm.
 The sinoartial node is the primary pacemaker, firing at [60–100]{.c hint="rate"} bpm.
 :::
 
-In the second card, the "rate" hint is produced by the "::rate" snippet in the c2 brackets.
+In the second card, the "rate" hint is produced by the "::rate" snippet in the c2 brackets. Separate cards that are produced by the same template like this are known as siblings, and one of the big advantages with the cloze-style cards is that you can quickly make many cards using this template -> sibling system.
 
 ### Image-occlusion cards
 
@@ -104,9 +104,11 @@ Note that for both cloze cards and image occlusion cards, we still strive to sat
 
 ## How to use Anki effectively
 
+Getting the most out of Anki starts with using Anki the way it was designed.
+
 ### Rating habits
 
-Getting the most out of Anki starts with using Anki the way it was designed. There are two primary mistakes that students might make as they use Anki. The biggest issue is poor rating habits. You're given a choice of four possible ratings for any given card you review, Again, Hard, Good, Easy. Of these four, 90% of your ratings should either be Again or Good. Hard and Easy should only be used for cards that were either recalled with great difficulty or recalled very easily. If you're ever unsure, default to Good, and don't try to schedule the card yourself by selecting Hard, Good, or Easy based on the estimated scheduling time shown on the button.
+The biggest mistake students can make when using Anki for the first time is poor rating habits. You're given a choice of four possible ratings for any given card you review, Again, Hard, Good, Easy. Of these four, 90% of your ratings should either be Again or Good. Hard and Easy should only be used for cards that were either recalled with great difficulty or recalled very easily. If you're ever unsure, default to Good, and don't try to schedule the card yourself by selecting Hard, Good, or Easy based on the estimated scheduling time shown on the button.
 
 Again is the option you use when you fail to remember a card. Failing to remember cards is fine and accepted, but you have mark it appropriately. If you didn't remember a card, or remembered a card so slowly that it wouldn't be acceptable in testing conditions, rate it as Again. Hard is only used for cards that you remembered successfully, but only after great difficulty. You should rarely select hard, and never select Hard for cards you failed to remember. 
 
@@ -147,6 +149,14 @@ These settings involve how new cards get treated by the scheduling algorithm. As
 If you miss a card and rate it as Again, the card becomes a relearning card, and repeats the learning steps until it can graduate again.
 
 In general, you don't need to worry about these settings. Ensure that learning and relearning steps are set to 10-15 minutes, and set Leech action to Tag Only. Leeches are cards you miss consistently. This often implies a problem with how the card itself is designed. By tagging them, you can go through and fix those cards. Suspending those cards runs the risk of losing the fact that they're supposed to test. 
+
+### Other useful settings
+
+Under Tools > Preferences on the top bar of Anki for Desktop, you can find some other extremely useful settings. These are separate from the deck options we've looked at previously. Under the Appearance tab, you can find some settings to reduce distractions. Under the Review tab, there's an option to "Show next review time above answer buttons". It's highly recommended that this option is turned off. The next review time isn't information you should think about when rating the difficulty of a card review, but having it present can influence what rating you give when reviewing. 
+
+## Outro
+
+Although Anki can seem like a lot when you're first starting out, it's such a powerful tool that it's well worth the investment. Make good cards as you go, be diligent with keeping up with your routine, and *please* active FSRS. You'll be well on your way to mastery in no time. If you want to dive more deeply into the nuts and bolts of Anki, Anki Web has a [thorough collection of documentation on every aspect of the program](https://docs.ankiweb.net/). You can also download [shared decks](https://ankiweb.net/shared/decks) other people have made on a wide variety of subjects, or look through fun and useful [add-ons](https://ankiweb.net/shared/addons) for the base app others have developed. There's an incredibly active community using and developing the app, and it's well worth looking into what they're working on. 
 
 
 
